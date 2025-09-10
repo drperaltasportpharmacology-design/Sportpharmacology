@@ -1,0 +1,5 @@
+{
+  "name": "FitPlan IA",
+  "description": "Una aplicación de fitness impulsada por IA para calcular tus necesidades calóricas diarias para volumen, definición o mantenimiento de peso. Obtén sugerencias personalizadas de dieta y rutina de ejercicios basadas en tus objetivos.",
+  "requestFramePermissions": []
+}
